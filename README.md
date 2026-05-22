@@ -1,9 +1,8 @@
-# Hangaman Game
-a simple text- based Hangaman Game Developed using Python.
+# Stock portfolio Tracker
+A simple Stock portfolio Tracker developed using python.
 Features:
-  -Random word selection
-  -guessing letters
-  -Limited attempts
-
-  created by:
-   -K.Pavani
+ -Track stock investments
+ -calculates total portfolio value
+ -User input handling
+Created by:
+-K.Pavani
